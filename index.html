@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>THE WEALTH ACADEMY</title>
+<meta name="description" content="You're not failing at AI. You're failing at input. The build process behind a real entertainment company, taught as a curriculum.">
+<meta name="theme-color" content="#0B0A08">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ACADEMY">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<style>
+  :root{
+    --ink:#0B0A08; --ink2:#13110D; --bone:#F4EFE3; --dim:#A79C86;
+    --gold:#C9A227; --gold2:#8A6A1F; --line:rgba(201,162,39,.22);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--ink);color:var(--bone);
+    font-family:Georgia,'Times New Roman',serif;line-height:1.62;
+    font-size:17px;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:0 22px}
+  .kicker{
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);
+  }
+  h1,h2,h3{font-weight:normal;letter-spacing:.01em;line-height:1.14;margin:0}
+  h1{font-size:clamp(34px,9vw,54px);letter-spacing:.005em}
+  h2{font-size:clamp(23px,5.6vw,31px);margin-bottom:14px}
+  h3{font-size:19px;color:var(--gold);margin-bottom:6px}
+  p{margin:0 0 16px;color:#E6DFD0}
+  .lede{font-size:19px;color:var(--bone)}
+  .dim{color:var(--dim)}
+  .rule{height:1px;background:var(--line);border:0;margin:0}
+  section{padding:52px 0}
+  .hero{padding:74px 0 46px;text-align:center}
+  .hero h1{margin:18px 0 20px}
+  .hero .sub{font-size:18px;color:#DCD4C3;max-width:38ch;margin:0 auto 30px}
+  .gold{color:var(--gold)}
+  .btn{
+    display:inline-block;background:var(--gold);color:#171204;text-decoration:none;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    font-weight:700;font-size:15px;letter-spacing:.1em;text-transform:uppercase;
+    padding:17px 30px;border-radius:2px;
+  }
+  .btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold2)}
+  .btn:active{opacity:.82}
+  .receipts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin:8px 0 0}
+  .receipts div{background:var(--ink2);padding:18px 16px}
+  .receipts b{display:block;font-size:27px;color:var(--gold);letter-spacing:.02em;line-height:1.1}
+  .receipts span{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+  .mods{border-top:1px solid var(--line)}
+  .mod{border-bottom:1px solid var(--line);padding:20px 0;display:flex;gap:16px}
+  .mod .n{font-family:-apple-system,sans-serif;font-size:12px;letter-spacing:.16em;color:var(--gold2);padding-top:5px;min-width:26px}
+  .mod p{margin:6px 0 0;font-size:15.5px;color:#CFC7B6}
+  .tier{border:1px solid var(--line);background:var(--ink2);padding:24px 20px;margin-bottom:14px}
+  .tier .price{font-size:30px;color:var(--gold);margin:6px 0 2px}
+  .tier .price small{font-size:13px;color:var(--dim);font-family:-apple-system,sans-serif;letter-spacing:.1em}
+  .tier ul{margin:14px 0 0;padding-left:18px;color:#CFC7B6;font-size:15.5px}
+  .tier li{margin-bottom:7px}
+  .tag{font-family:-apple-system,sans-serif;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#171204;background:var(--gold);padding:3px 8px;border-radius:2px;vertical-align:middle}
+  .quote{border-left:2px solid var(--gold2);padding-left:18px;margin:0 0 18px;font-size:19px;color:var(--bone)}
+  details{border-bottom:1px solid var(--line);padding:15px 0}
+  summary{cursor:pointer;font-size:17px;color:var(--bone);list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"+ ";color:var(--gold)}
+  details[open] summary::before{content:"\2013 "}
+  details p{margin:12px 0 0;font-size:15.5px;color:#CFC7B6}
+  footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13.5px;color:var(--dim);text-align:center}
+  a{color:var(--gold)}
+  .cta{text-align:center;padding:56px 0}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <div class="hero">
+    <div class="kicker">The Wealth Academy</div>
+    <h1>You&rsquo;re not failing at AI.<br><span class="gold">You&rsquo;re failing at input.</span></h1>
+    <p class="sub">One artist and one AI partner built a real entertainment company. A language. A spellbook. A webtoon. A catalogue. Here are the receipts, and the exact inputs that made them.</p>
+    <a class="btn" href="#enrol">Start with the diagnosis</a>
+    <p class="dim" style="margin-top:18px;font-size:13.5px">Free. No community fee. No guru.</p>
+  </div>
+
+  <hr class="rule">
+
+  <section>
+    <div class="kicker">The diagnosis</div>
+    <h2 style="margin-top:14px">Everyone else swears by it. You got nothing.</h2>
+    <p>You opened the tool. You typed something reasonable. It gave you something reasonable back, and reasonable does not sell anything.</p>
+    <p>So you concluded the tool is overhyped, or that you&rsquo;re not technical enough, or that the people posting those results must be lying.</p>
+    <p>None of that is it. The tool did exactly what you asked. You asked for content. Content is the cheapest thing it can make.</p>
+    <p class="lede">The people getting real output are not writing better prompts. They are feeding in a world.</p>
+    <p>That is the whole course. Everything else in here is how you build the world, and what it turns into when you do.</p>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <div class="kicker">The receipts</div>
+    <h2 style="margin-top:14px">Not a pitch. A build log.</h2>
+    <p>Every number below came out of the same pipeline this course teaches, made by one person working with an AI partner, not a studio.</p>
+    <div class="receipts">
+      <div><b>347</b><span>Words in an invented language</span></div>
+      <div><b>61</b><span>Pages in the spellbook</span></div>
+      <div><b>36</b><span>Finished music masters</span></div>
+      <div><b>3</b><span>Webtoon episodes shipped</span></div>
+      <div><b>2</b><span>Live apps</span></div>
+      <div><b>4</b><span>Platforms, running daily</span></div>
+    </div>
+    <p style="margin-top:22px">Nobody bought an audience for this. Nobody bought a following. The world came first, the content fell out of the world, and the audience followed the world.</p>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <div class="kicker">The curriculum</div>
+    <h2 style="margin-top:14px">Six modules, in the order that actually works</h2>
+    <div class="mods">
+      <div class="mod"><div class="n">01</div><div><h3>The Input Doctrine</h3><p>Why output is garbage and input is everything. Intent, source material, concrete deliverables. The difference between asking for content and commissioning a system.</p></div></div>
+      <div class="mod"><div class="n">02</div><div><h3>World Before Content</h3><p>Build the canon first: characters, rules, names, the things that never change. Canon is what makes a thousand posts feel like one world instead of a thousand orphans.</p></div></div>
+      <div class="mod"><div class="n">03</div><div><h3>The Language Engine</h3><p>How an invented language becomes a retention machine. The method for coining words that sound like they belong, and why people come back to learn them.</p></div></div>
+      <div class="mod"><div class="n">04</div><div><h3>One Asset, Many Posts</h3><p>The pipeline. One finished piece becomes a short, a carousel, a caption, a lesson and a page in a book. Stop making posts and start making assets.</p></div></div>
+      <div class="mod"><div class="n">05</div><div><h3>The Two Lanes</h3><p>Brand separation, platform rules and compliance. How to run a family-safe front door and a separate adult tier without either one poisoning the other.</p></div></div>
+      <div class="mod"><div class="n">06</div><div><h3>The Receipts Room</h3><p>The money mechanics. What to charge, what to give away, how a free diagnosis becomes a paid course, and the dashboards you actually look at.</p></div></div>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <div class="kicker">Honestly</div>
+    <h2 style="margin-top:14px">Who this is for, and who it is not</h2>
+    <p><strong class="gold">For you if</strong> you have something real to sell or something real to say, and you are tired of producing things that look fine and move nobody.</p>
+    <p><strong class="gold">Not for you if</strong> you want a prompt pack and a promise. There is no pack here that does it for you. The course is the process, and the process takes work you have to do yourself.</p>
+    <p class="dim">There is no community to join, no cohort fee, no upsell ladder. You get the curriculum and you build. That is deliberate.</p>
+  </section>
+
+  <hr class="rule">
+
+  <section id="enrol">
+    <div class="kicker">Enrolment</div>
+    <h2 style="margin-top:14px">Start with the diagnosis, free</h2>
+    <p>The first lesson and the input checklist, at no cost. If the diagnosis lands, the rest is here.</p>
+
+    <div class="tier">
+      <div class="kicker" style="color:var(--dim)">Tier 1</div>
+      <div class="price">Free</div>
+      <h3 style="margin-top:10px">The Diagnosis</h3>
+      <ul>
+        <li>Lesson 01, The Input Doctrine</li>
+        <li>The input checklist</li>
+        <li>The receipts walkthrough</li>
+      </ul>
+      <p style="margin:18px 0 0"><a class="btn ghost" href="mailto:hoodjukku@gmail.com?subject=WEALTH%20ACADEMY%20-%20Free%20Diagnosis&amp;body=Send%20me%20the%20free%20diagnosis%20lesson%20and%20the%20input%20checklist.%0A%0AName%3A%0AWhat%20I%20am%20building%3A">Get the free lesson</a></p>
+    </div>
+
+    <div class="tier">
+      <div class="kicker" style="color:var(--dim)">Tier 2 &nbsp;<span class="tag">Core</span></div>
+      <div class="price">$47</div>
+      <h3 style="margin-top:10px">The Input Doctrine</h3>
+      <ul>
+        <li>All six modules</li>
+        <li>The canon worksheet</li>
+        <li>The one-asset-many-posts pipeline map</li>
+        <li>Lifetime access, no renewal</li>
+      </ul>
+      <p style="margin:18px 0 0"><a class="btn" href="mailto:hoodjukku@gmail.com?subject=WEALTH%20ACADEMY%20-%20The%20Input%20Doctrine&amp;body=I%20want%20The%20Input%20Doctrine.%0A%0AName%3A%0AWhat%20I%20am%20building%3A">Enrol</a></p>
+    </div>
+
+    <div class="tier">
+      <div class="kicker" style="color:var(--dim)">Tier 3</div>
+      <div class="price">$197</div>
+      <h3 style="margin-top:10px">The Full Build</h3>
+      <ul>
+        <li>Everything in The Input Doctrine</li>
+        <li>The language starter kit, 100 words and the coinage method</li>
+        <li>The two-lane compliance sheet</li>
+        <li>The pricing and dashboard templates</li>
+      </ul>
+      <p style="margin:18px 0 0"><a class="btn" href="mailto:hoodjukku@gmail.com?subject=WEALTH%20ACADEMY%20-%20The%20Full%20Build&amp;body=I%20want%20The%20Full%20Build.%0A%0AName%3A%0AWhat%20I%20am%20building%3A">Enrol</a></p>
+    </div>
+
+    <p class="dim" style="font-size:13.5px;margin-top:8px">Pricing is a starting recommendation and can be changed in one line. Every link opens an email to hoodjukku@gmail.com so nothing depends on a third-party checkout while the launch is being finished.</p>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <div class="kicker">Questions</div>
+    <h2 style="margin-top:14px">The ones people actually ask</h2>
+    <details><summary>Do I need to be technical?</summary><p>No. Nothing here is code. It is input discipline, canon and a pipeline. If you can describe your own product clearly you can do this.</p></details>
+    <details><summary>Will this work for something that is not entertainment?</summary><p>The method is world-first, then content. It works for any brand with a voice. The receipts happen to be entertainment because that is what was built.</p></details>
+    <details><summary>Is there a community or a group call?</summary><p>No, deliberately. No community fee, no cohort, no guru dependency. You get the curriculum and you build.</p></details>
+    <details><summary>What if I already use AI every day?</summary><p>Then Module 02 is the one that will change your output. Most daily users have no canon, which is why their content never compounds.</p></details>
+  </section>
+
+  <div class="cta">
+    <hr class="rule" style="margin-bottom:46px">
+    <h2>The tool was never the problem.</h2>
+    <p class="dim" style="max-width:34ch;margin:0 auto 26px">Start with the free diagnosis and see whether it names the thing you have been feeling.</p>
+    <a class="btn" href="mailto:hoodjukku@gmail.com?subject=WEALTH%20ACADEMY%20-%20Free%20Diagnosis&amp;body=Send%20me%20the%20free%20diagnosis%20lesson%20and%20the%20input%20checklist.%0A%0AName%3A%0AWhat%20I%20am%20building%3A">Start with the diagnosis</a>
+  </div>
+
+  <footer>
+    THE WEALTH ACADEMY &middot; a HOOD JUKKU teaching vehicle<br>
+    Real receipts, not prompt packs.
+  </footer>
+
+</div>
+</body>
+</html>
